@@ -1,6 +1,3 @@
-<p align="center">
-  <img src="./banner.png" width="100%" alt="Srey - AI/ML and Software Engineering">
-</p>
 
 <h1 align="center">
   SREY
